@@ -1,0 +1,29 @@
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    location    "constant";
+    object      towerProperties;
+}
+P0              86100.0;
+rho0            1.05936;
+cp_a            1005.0;
+cp_w            4182.0;
+h_fg            2425000.0;
+D_v             2.55e-5;
+Sc_t            0.70;
+YvRef           0.004890;
+Tw_in           309.8000;
+G_w             7.3944;
+K_a             0.836000;
+Le_f            0.865;
+D_fill          1.0000e+05;
+F_fill          32.2000;
+L_z             3.00;
+tsActive        true;
+D_ts            2.0000e+05;
+F_ts            23.9000;
+C_cond          20.0000;
+h_v_ts          18000.00;
+T_ts            285.6500;

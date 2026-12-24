@@ -1,0 +1,49 @@
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    location    "system";
+    object      controlDict;
+}
+application     coolingTowerSimpleFoam;
+startFrom       startTime;
+startTime       0;
+stopAt          endTime;
+endTime         1600;
+deltaT          1;
+writeControl    timeStep;
+writeInterval   1600;
+purgeWrite      1;
+writeFormat     ascii;
+writePrecision  7;
+writeCompression off;
+timeFormat      general;
+timePrecision   6;
+runTimeModifiable true;
+
+functions
+{
+    inletPressure
+    {
+        type            surfaceFieldValue;
+        libs            ("libfieldFunctionObjects.so");
+        writeControl    writeTime;
+        writeFields     false;
+        regionType      patch;
+        name            air_inlet;
+        operation       areaAverage;
+        fields          (p_rgh U T Yv);
+    }
+    outletPressure
+    {
+        type            surfaceFieldValue;
+        libs            ("libfieldFunctionObjects.so");
+        writeControl    writeTime;
+        writeFields     false;
+        regionType      patch;
+        name            fan_outlet;
+        operation       areaAverage;
+        fields          (p_rgh U T Yv);
+    }
+}

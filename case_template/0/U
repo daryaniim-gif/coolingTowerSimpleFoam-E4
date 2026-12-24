@@ -1,0 +1,18 @@
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       volVectorField;
+    object      U;
+}
+dimensions      [0 1 -1 0 0 0 0];
+internalField   uniform (-1.5 1.5 0);
+boundaryField
+{
+    air_inlet       { type pressureInletOutletVelocity; value uniform (-3.0 0 0); }
+    fan_outlet      { type fixedValue; value uniform (0 6.99238 0); }
+    basin_bottom    { type noSlip; }
+    casing_walls    { type noSlip; }
+    symmetry_axis   { type symmetry; }
+    frontAndBack    { type empty; }
+}

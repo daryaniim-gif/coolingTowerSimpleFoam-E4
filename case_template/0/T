@@ -1,0 +1,18 @@
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       volScalarField;
+    object      T;
+}
+dimensions      [0 0 0 1 0 0 0];
+internalField   uniform 283.1500;
+boundaryField
+{
+    air_inlet       { type inletOutlet; inletValue uniform 283.1500; value uniform 283.1500; }
+    fan_outlet      { type zeroGradient; }
+    basin_bottom    { type zeroGradient; }
+    casing_walls    { type zeroGradient; }
+    symmetry_axis   { type symmetry; }
+    frontAndBack    { type empty; }
+}

@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this solver or workflow in your research, please cite the associated manuscript."
+title: "coolingTowerSimpleFoam: 2D OpenFOAM Solver for Cross-Flow Wet Cooling Towers with Passive Porous Thermosyphon Condensers"
+type: software
+authors:
+  - family-names: "Daryani"
+    given-names: "Mohammad"
+    affiliation: "Peter the Great Saint Petersburg Polytechnic University; Tabriz University of Technology"
+  - family-names: "Gheshlaghi"
+    given-names: "Majid"
+    affiliation: "Tabriz University of Technology"
+  - family-names: "Fatehifar"
+    given-names: "Esmaeil"
+    affiliation: "Tabriz University of Technology"
+  - family-names: "Farzan"
+    given-names: "Neda"
+    affiliation: "Technical and Vocational University (TVU)"
+version: "1.0.0"
+date-released: "2026-12-24"
+license: GPL-3.0
+keywords:
+  - OpenFOAM
+  - cooling tower
+  - computational fluid dynamics
+  - thermosyphon condenser
+  - Merkel-Poppe evaporation
+  - water conservation
