@@ -95,14 +95,14 @@ python3 scripts/postprocess_fields.py case_template
 
 ## Verification & Validation Summary
 
-Grid independence was verified across three conformal structured grids (coarse: 9,668 cells; medium: 19,798 cells; fine: 40,096 cells; max skewness = 0.303) on the moderate-season plant operating state ($T_{a,\mathrm{in}} = 25.85^\circ\text{C}$, $\text{RH} = 27\%$, $T_{w,\mathrm{in}} = 309.80\text{ K}$, $P_0 = 86.1\text{ kPa}$):
+Grid independence was verified across three conformal structured grids (coarse: 9,668 cells; medium: 19,798 cells; fine: 40,096 cells; max skewness = 0.303) on the moderate-season plant operating state ($T_{a,\mathrm{in}} = 25.85^\circ\text{C}$, $\text{RH} = 27\$%, $T_{w,\mathrm{in}} = 309.80\text{ K}$, $P_0 = 86.1\text{ kPa}$):
 
 | Variable | Coarse (9,668) | Medium (19,798) | Fine (40,096) | $\text{GCI}_{\text{fine}}^{21}$ (%) | Plant Data | Deviation |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
 | $T_{w,\mathrm{out}}$ (K) | 305.209 | 305.180 | 305.161 | 0.014 | 305.10 | $+0.061\text{ K}$ |
-| Cooling range $R$ (K) | 4.591 | 4.620 | 4.639 | 0.948 | 4.700 | $-1.29\%$ |
+| Cooling range $R$ (K) | 4.591 | 4.620 | 4.639 | 0.948 | 4.700 | $-1.29\$% |
 | $\dot{m}_{\mathrm{evap}}$ ($\text{kg s}^{-1}\text{ m}^{-1}$) | 0.06691 | 0.06692 | 0.06690 | 0.035 | — | — |
-| $\Delta P_{\mathrm{stat}}$ (Pa) | 130.22 | 128.87 | 126.33 | 2.857 | 140.0 | $-9.76\%$ |
+| $\Delta P_{\mathrm{stat}}$ (Pa) | 130.22 | 128.87 | 126.33 | 2.857 | 140.0 | $-9.76\$% |
 
 ---
 
